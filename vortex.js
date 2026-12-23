@@ -67,7 +67,7 @@ const Vortex = (() => {
   addEventListener('resize', size); document.addEventListener('visibilitychange', run);
   addEventListener('pointermove', (e) => { px += ((e.clientX / w - 0.5) - px) * 0.08; py += ((e.clientY / h - 0.5) - py) * 0.08; });
 
-  const places = { play: { x: innerWidth < 820 ? 0.5 : 0.73, y: innerWidth < 820 ? 0.74 : 0.5, k: innerWidth < 820 ? 0.72 : 0.6, tilt: 0.44 } };
+  const places = { play: { x: innerWidth < 820 ? 0.5 : 0.73, y: innerWidth < 820 ? 0.95 : 0.5, k: innerWidth < 820 ? 0.72 : 0.6, tilt: 0.44 } };
   return {
     colours, start() { size(); run(); },
     go(page) { Object.assign(aim, places[page]); if (still) run(); },
