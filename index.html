@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vortex Client: a Minecraft launcher in your colours</title>
+<meta name="description" content="Vortex Client is a free Windows launcher for Minecraft: Java Edition with animated menus, custom gradient colours, an FPS boost that needs no mods, and one-click Fabric mods.">
+<meta property="og:title" content="Vortex Client"><meta property="og:description" content="A free Minecraft: Java Edition launcher with animated menus, custom gradients and an FPS boost."><meta property="og:image" content="https://jaydenyendumont.github.io/vortex-client/play.jpg">
+<link rel="icon" href="icon.png"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="vortex" aria-hidden="true"></canvas>
+<header><a class="brand" href="#top"><img src="icon.png" alt="" width="34" height="34">Vortex Client</a><nav><a href="#features">Features</a><a href="#install">Install</a><a href="#questions">Questions</a></nav></header>
+<main id="top">
+<section class="hero">
+  <h1>Minecraft, launched in your colours</h1>
+  <p>Vortex Client is a free launcher for Minecraft: Java Edition. Design your own gradient, turn on the FPS boost, pick a version and play.</p>
+  <a class="get" href="https://github.com/jaydenyendumont/vortex-client/releases/latest/download/Vortex-Client-Setup.exe">Download for Windows</a>
+  <p class="fine">Version 1.1.0, 121 MB, 64-bit Windows. You need to own Minecraft: Java Edition.</p>
+  <div class="try"><span id="tryLabel">Try a gradient on this page</span><div id="swatches" role="group" aria-labelledby="tryLabel"></div></div>
+</section>
+<div class="body">
+<section class="shot"><img src="play.jpg" width="1770" height="1110" alt="The Vortex Play page: a large version number, a Fabric or Vanilla switch, and a gradient play button beside a swirling vortex of blocks"></section>
+
+<section id="features" class="split">
+  <div><h2>A launcher that moves</h2>
+  <p>A vortex of 3D blocks spins behind every page. It speeds up as your game downloads and bursts when Minecraft opens. Pages open outwards from your click, and the play button fills up as the progress bar.</p>
+  <p>Prefer it calm? Switch to reduced animations in Settings. Vortex also stops animating while you play.</p></div>
+  <div><h2>Your gradient, everywhere</h2>
+  <p>Mix up to eight colours, set the angle and choose how fast they flow. Buttons, sliders, backgrounds and the vortex all change as you drag.</p>
+  <p>Start from eight presets, let Surprise me pick, save your favourites, or send a friend a share code.</p></div>
+</section>
+<section class="shot"><img loading="lazy" src="colours.jpg" width="1770" height="1110" alt="The Colours page with a gradient editor, angle and flow speed sliders, and presets"></section>
+
+<section class="split">
+  <div><h2>FPS boost without mods</h2>
+  <p>One switch tunes Java for your version and PC, gives Minecraft higher priority in Windows, and sets each version to its fastest video settings: no frame cap, no VSync, shorter render distance and simpler effects.</p>
+  <p>The game looks plainer with it on, and the gain depends on your PC. Turn it off and your old video settings come back.</p></div>
+  <div><h2>Mods when you want them</h2>
+  <p>Play Vanilla or Fabric. Search Modrinth inside the launcher and install a mod along with everything it needs, or add a performance pack that includes Sodium and Lithium.</p>
+  <p>Drop in your own .jar files, and switch any mod off without deleting it.</p></div>
+</section>
+<section class="shot"><img loading="lazy" src="settings.jpg" width="1770" height="1110" alt="The Settings page with FPS boost, graphics card, memory and window size options"></section>
+
+<section><h2>Everything else it does</h2>
+<dl>
+  <div><dt>Versions</dt><dd>Install any release from Mojang's official list, plus snapshots.</dd></div>
+  <div><dt>Java</dt><dd>The right Java for each version downloads by itself.</dd></div>
+  <div><dt>Worlds and mods</dt><dd>Each version keeps its own, so an update can't mix them up.</dd></div>
+  <div><dt>Repair</dt><dd>Checks every game file and replaces damaged ones.</dd></div>
+  <div><dt>Game log</dt><dd>If Minecraft crashes, read or copy the log to see why.</dd></div>
+  <div><dt>Sign-in</dt><dd>You sign in on Microsoft's own page. Vortex never sees your password, and the saved sign-in is encrypted on your PC.</dd></div>
+</dl></section>
+
+<section id="install"><h2>Install it</h2>
+<ol>
+  <li><b>Download and run the installer.</b> It adds Vortex to your desktop and Start menu.</li>
+  <li><b>Get past the Windows warning.</b> Vortex isn't code-signed yet, so Windows may say the publisher is unknown. If you downloaded it from this page and want to continue, choose More info, then Run anyway.</li>
+  <li><b>Sign in and play.</b> Use the Microsoft account that owns Minecraft. The first launch of each version takes longer because the game has to download.</li>
+</ol>
+<details><summary>Check your download</summary><p>The SHA-256 of Vortex-Client-Setup.exe is:</p><code>c608c46d017f1c2cd450d5a7c7ac0285be451651a88bba655ef7556e56125465</code><p>In PowerShell, run <code>Get-FileHash Vortex-Client-Setup.exe</code> and compare.</p></details>
+</section>
+
+<section id="questions"><h2>Questions</h2>
+<details><summary>Is it free?</summary><p>Yes. You do need to own Minecraft: Java Edition.</p></details>
+<details><summary>Does it work on Mac or Linux?</summary><p>The download is for Windows only.</p></details>
+<details><summary>Can I play without a Microsoft account?</summary><p>No. Vortex checks that your account owns the game each time you play.</p></details>
+<details><summary>Does it include cheats?</summary><p>No. It is a launcher, and it adds nothing that gives you an advantage on servers. If you install mods, check the server's rules first.</p></details>
+<details><summary>How much memory should I give Minecraft?</summary><p>The default of up to 4 GB suits most people. Raise it in Settings if you use a lot of mods.</p></details>
+<details><summary>How do I remove it?</summary><p>Uninstall Vortex Client from Windows Settings. Back up any worlds you want first: Settings, then Open folder, shows where they are.</p></details>
+</section>
+<section class="end"><h2>Ready to play?</h2><a class="get" href="https://github.com/jaydenyendumont/vortex-client/releases/latest/download/Vortex-Client-Setup.exe">Download for Windows</a></section>
+<footer><p>Vortex Client is not an official Minecraft product. It is not approved by or associated with Mojang or Microsoft, and is not connected to other projects named Vortex.</p><p><a href="https://github.com/jaydenyendumont/vortex-client/releases">All versions</a> <a href="https://github.com/jaydenyendumont/vortex-client/issues">Report a problem</a></p></footer>
+</div></main>
+<script src="gradient.js"></script><script src="vortex.js"></script><script src="site.js"></script>
+</body></html>
